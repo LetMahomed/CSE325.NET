@@ -61,4 +61,6 @@ public class PizzaController : ControllerBase
 
         PizzaService.Delete(id);
 
- 
+        return NoContent();
+    }
+}
