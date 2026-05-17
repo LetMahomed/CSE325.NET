@@ -1,0 +1,14 @@
+/Users/letmahomed/Documents/School/CSE325.NET/W1/4-debug/bin/Debug/net11.0/4-debug
+/Users/letmahomed/Documents/School/CSE325.NET/W1/4-debug/bin/Debug/net11.0/4-debug.deps.json
+/Users/letmahomed/Documents/School/CSE325.NET/W1/4-debug/bin/Debug/net11.0/4-debug.runtimeconfig.json
+/Users/letmahomed/Documents/School/CSE325.NET/W1/4-debug/bin/Debug/net11.0/4-debug.dll
+/Users/letmahomed/Documents/School/CSE325.NET/W1/4-debug/bin/Debug/net11.0/4-debug.pdb
+/Users/letmahomed/Documents/School/CSE325.NET/W1/4-debug/obj/Debug/net11.0/4-debug.GeneratedMSBuildEditorConfig.editorconfig
+/Users/letmahomed/Documents/School/CSE325.NET/W1/4-debug/obj/Debug/net11.0/4-debug.AssemblyInfoInputs.cache
+/Users/letmahomed/Documents/School/CSE325.NET/W1/4-debug/obj/Debug/net11.0/4-debug.AssemblyInfo.cs
+/Users/letmahomed/Documents/School/CSE325.NET/W1/4-debug/obj/Debug/net11.0/4-debug.csproj.CoreCompileInputs.cache
+/Users/letmahomed/Documents/School/CSE325.NET/W1/4-debug/obj/Debug/net11.0/4-debug.dll
+/Users/letmahomed/Documents/School/CSE325.NET/W1/4-debug/obj/Debug/net11.0/refint/4-debug.dll
+/Users/letmahomed/Documents/School/CSE325.NET/W1/4-debug/obj/Debug/net11.0/4-debug.pdb
+/Users/letmahomed/Documents/School/CSE325.NET/W1/4-debug/obj/Debug/net11.0/4-debug.genruntimeconfig.cache
+/Users/letmahomed/Documents/School/CSE325.NET/W1/4-debug/obj/Debug/net11.0/ref/4-debug.dll
